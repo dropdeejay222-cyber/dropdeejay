@@ -84,10 +84,11 @@
             animation: pulse 2s infinite ease-in-out;
         }
 
-        .image-container {
+        .content-card {
             width: 100%;
             max-width: 800px;
-            border: 2px solid rgba(79, 172, 254, 0.3);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(79, 172, 254, 0.3);
             border-radius: 15px;
             overflow: hidden;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
@@ -102,7 +103,20 @@
         }
 
         .image-container:hover img {
-            transform: scale(1.05);
+            transform: scale(1.02);
+        }
+
+        .music-notes {
+            padding: 25px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .music-notes h2 {
+            color: #4facfe;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
         }
 
         @keyframes pulse {
@@ -111,15 +125,9 @@
             100% { transform: scaleX(1); opacity: 0.8; }
         }
 
-        /* Mobile Menu adjustment */
         @media (max-width: 600px) {
-            nav ul {
-                gap: 15px;
-                padding: 10px 20px;
-            }
-            nav ul li a {
-                font-size: 0.75rem;
-            }
+            nav ul { gap: 15px; padding: 10px 20px; }
+            nav ul li a { font-size: 0.75rem; }
         }
     </style>
 </head>
@@ -139,8 +147,15 @@
         <div class="underline"></div>
     </header>
 
-    <div class="image-container">
-        <img src="broo.png" alt="DROP DEEJAY UG Team">
+    <div class="content-card">
+        <div class="image-container">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Cool Sports Car">
+        </div>
+        
+        <div class="music-notes">
+            <h2>The Rhythm of the Ride</h2>
+            <p>Music isn't just sound; it's the engine that drives the soul. Just like a finely tuned supercar, a perfect mix requires precision, timing, and a lot of horsepower. Whether it's the deep bass of the streets or the high-frequency energy of the club, we keep the tempo moving.</p>
+        </div>
     </div>
 
 </body>
