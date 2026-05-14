@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DROP DEEJAY UG</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f0f 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Inter', sans-serif;
+            color: white;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* --- Navigation Menu --- */
+        nav {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px 0;
+            margin-bottom: 40px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #4facfe;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: 'Syncopate', sans-serif;
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            letter-spacing: -2px;
+            text-transform: uppercase;
+            background: linear-gradient(to bottom, #ffffff 30%, #4facfe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 15px rgba(79, 172, 254, 0.5));
+            margin-bottom: 10px;
+        }
+
+        .underline {
+            width: 100px;
+            height: 4px;
+            background: #4facfe;
+            margin: 0 auto;
+            border-radius: 2px;
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        .image-container {
+            width: 100%;
+            max-width: 800px;
+            border: 2px solid rgba(79, 172, 254, 0.3);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-top: 20px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { transform: scaleX(1); opacity: 0.8; }
+            50% { transform: scaleX(1.3); opacity: 1; }
+            100% { transform: scaleX(1); opacity: 0.8; }
+        }
+
+        /* Mobile Menu adjustment */
+        @media (max-width: 600px) {
+            nav ul {
+                gap: 15px;
+                padding: 10px 20px;
+            }
+            nav ul li a {
+                font-size: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">GALLERY</a></li>
+            <li><a href="#">CONTACTS</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>DROP DEEJAY UG</h1>
+        <div class="underline"></div>
+    </header>
+
+    <div class="image-container">
+        <img src="broo.png" alt="DROP DEEJAY UG Team">
+    </div>
+
+</body>
+</html>
